@@ -1,0 +1,6 @@
+{
+  "name": "Clone by Johan",
+  "description": "Aplikasi Android native untuk meng-klon aplikasi seperti WhatsApp dan Meta Viewpoint hingga 100 klon, dilengkapi fitur Stealth Mode, Signature Bypass, Device ID & IMEI Virtual otomatis, serta pengaturan izin custom untuk kustomisasi performa optimal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
